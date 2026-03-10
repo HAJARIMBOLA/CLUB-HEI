@@ -1,0 +1,172 @@
+/* Styles généraux pour le corps de la page */
+body {
+    background: linear-gradient(to right, #0f0c29, #302b63, #001948);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Style des titres principaux */
+h1 {
+    display: flex;
+    align-items: center;
+}
+
+/* Barre de navigation */
+nav {
+    background: linear-gradient(to right, #0f0c29, #302b63, #001948);
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Style du bouton personnalisé */
+.put {
+    background: linear-gradient(to right, #d8f404, #bce502, #ffd106);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    border-radius: 5px;
+    transition: background 0.5s;
+    display: inline-block;
+    text-align: center;
+    line-height: 40px;
+    color: whitesmoke;
+    text-decoration: none;
+    width: 200px;
+    height: 40px;
+}
+
+/* Titre dans la barre de navigation */
+nav h1 {
+    color: #f4c542;
+    margin: 0;
+    font-size: 24px;
+}
+
+/* Barre de recherche */
+nav .search-bar {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+}
+
+nav .search-bar input {
+    width: 300px;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    text-align: center;
+}
+
+/* Liste de navigation */
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+nav ul li a:hover {
+    background: #f4c542;
+    color: #1e1e2f;
+}
+
+/* Conteneur principal */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Cartes de clubs */
+.frame {
+    background: #252547;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease-in-out;
+}
+
+.frame:hover {
+    transform: scale(1.05);
+}
+
+.frame h3 {
+    color: #f4c542;
+}
+
+/* Section image dans les cartes */
+.photo {
+    width: 100%;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.photo img {
+    max-width: 100%;
+    max-height: 100%;
+    border-radius: 10px;
+}
+
+/* Logo dans la barre de navigation */
+.logo {
+    width: 60px;
+    height: 60px;
+}
+
+/* Style du texte */
+p {
+    color: white;
+}
+
+/* Pied de page */
+footer {
+    background-color: #000;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: linear;
+    align-items: center;
+}
+
+.social-links {
+    margin: 10px 0;
+}
+
+.footer-logo {
+    width: 80px;
+    margin-bottom: 10px;
+}
+
+/* Style du titre principal */
+.titre {
+    text-align: center;
+}
